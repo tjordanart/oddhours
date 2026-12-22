@@ -4,7 +4,8 @@
 
 A cooperative multiplayer observation game where players inspect illustrated rooms, discuss suspicious details, and vote on the object that feels out of place.
 
-**Live Demo:** [Play Odd Hours](https://oddhours.onrender.com/)
+**Live Demo:** [Play Odd Hours](https://oddhours.onrender.com/)  
+**Portfolio:** [View Project on tjordanart.com](https://www.tjordanart.com/odd-hours)
 
 ## Overview
 
